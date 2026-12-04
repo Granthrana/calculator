@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Four Operations Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Four operations</h1>
+
+    <label for="a">First number
+      <input id="a" type="number" step="any" inputmode="decimal">
+    </label>
+
+    <label for="b">Second number
+      <input id="b" type="number" step="any" inputmode="decimal">
+    </label>
+
+    <div id="operations" aria-label="Calculator operations">
+      <button type="button" data-op="+">Add</button>
+      <button type="button" data-op="-">Subtract</button>
+      <button type="button" data-op="*">Multiply</button>
+      <button type="button" data-op="/">Divide</button>
+    </div>
+
+    <p id="result" role="status" aria-live="polite">Enter two numbers and choose an operation.</p>
+  </main>
+</body>
+</html>
